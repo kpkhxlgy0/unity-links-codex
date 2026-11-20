@@ -5,7 +5,7 @@ const { test } = require("node:test");
 
 const repositoryRoot = resolve(__dirname, "..");
 const expectedRepository = "kpkhxlgy0/codex-plusplus";
-const expectedCommit = "513d55c6531de950a7ea638930bf7b8c032576de";
+const expectedCommit = "b56d73fabccc05ecc910bdd027727735aa17fa3c";
 
 function indentation(line) {
   return line.length - line.trimStart().length;
