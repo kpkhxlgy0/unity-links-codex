@@ -54,8 +54,7 @@ codexplusplus validate-tweak (Resolve-Path .).Path
 
 ## 兼容性
 
-组件版本 `0.2.2` 与 `unity-links-unity` 版本 `0.2.2` 配套验证。总入口仓库会固定一对共同验证过的组件
-commit。
+请将插件 `0.2.3` 与 `unity-links-unity` 版本 `0.2.5` 配套使用。总入口仓库会固定各组件的具体提交。
 
 ## 发布流程
 

@@ -55,8 +55,8 @@ path.
 
 ## Compatibility
 
-Component version `0.2.2` is tested with `unity-links-unity` version `0.2.2`. The umbrella repository pins the exact
-component commits validated together.
+Use tweak version `0.2.3` with `unity-links-unity` version `0.2.5`. The umbrella repository pins the exact
+component commits.
 
 ## Release Process
 
